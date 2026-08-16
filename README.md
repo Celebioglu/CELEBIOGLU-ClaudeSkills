@@ -18,13 +18,14 @@ KAT – SALON – RAF yapısı ile organize edilmiş, hem insan hem de AI agent�
 
 | Kod | Salon | Açıklama |
 |-----|-------|-------------|
-| 000 | General AI Systems | PromptCraft, Multi-Agent Orchestration, Research Orchestrator |
+| 000 | General AI Systems | PromptCraft, Multi-Agent Orchestration, Research Orchestrator, **Agent Reach** |
 | 200 | Visa & Oturum | Schengen, ETIAS, Golden Visa, Blue Card, Digital Nomad Visa |
 | 600 | Business & Trade | Alüminyum ticareti, MEASVIA, Financial Intelligence |
 | 900 | History, Geography & Travel | Seyahat rehberleri, kültürel konular |
 
-## Mevcut Aktif SMART SKILL’ler (6 Adet)
+## Mevcut Aktif SMART SKILL’ler
 
+- **Agent Reach** (skills/agent-reach) — Claude Code ve diğer ajanlara Twitter/X, Reddit, YouTube, GitHub, Bilibili vb. için ücretsiz canlı internet erişimi (API key gerekmez)
 - Visa Documents Assistant v6.6
 - European Residence & Business Setup Guide v6.6
 - Travel Guide Generator v6.5
@@ -52,4 +53,4 @@ Tüm skill’ler agent’lar tarafından kolayca okunup genişletilebilir format
 
 Yeni skill eklemek için `templates/skill-template/` klasöründeki şablonu kullanın.
 
-Son Güncelleme: 14 Haziran 2026
+Son Güncelleme: 16 Ağustos 2026
