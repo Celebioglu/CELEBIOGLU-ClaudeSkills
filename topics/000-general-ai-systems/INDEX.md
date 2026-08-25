@@ -8,5 +8,6 @@ Bu salon, genel yapay zeka sistemleri, prompt engineering, agent orchestration v
 - 000.2 - Multi-Agent Orchestration
 - 000.3 - Research Orchestrator
 - 000.4 - Self-Learning Systems
+- [000.5 - Otonom Kodlama Ajanı Mimarileri (Hermes Agent Kalıpları)](000.5-hermes-agent-mimarileri/README.md)
 
-Son Güncelleme: 14 Haziran 2026
+Son Güncelleme: 25 Ağustos 2026
