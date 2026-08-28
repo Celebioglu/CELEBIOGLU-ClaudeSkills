@@ -15,7 +15,7 @@
     {
       "name": "marketing-skills",
       "source": "./marketing-skill",
-      "description": "44 marketing skills across 8 pods: Content, SEO & AEO, CRO, Channels, Growth, Intelligence, Sales enablement, and X/Twitter growth. 59 Python tools, 86 reference docs.",
+      "description": "45 marketing skills across 8 pods: Content, SEO & AEO, CRO, Channels (incl. Instagram post pre-publish review), Growth, Intelligence, Sales enablement, and X/Twitter growth. 62 Python tools, 89 reference docs.",
       "version": "2.9.0",
       "author": {
         "name": "Alireza Rezvani"
@@ -1230,6 +1230,27 @@
         "gemini",
         "marketing",
         "seo-complement"
+      ],
+      "category": "marketing"
+    },
+    {
+      "name": "instagram-post-review",
+      "source": "./marketing-skill/skills/instagram-post-review",
+      "description": "Pre-publish review of a single Instagram post — captions, hashtags, and format-fit — scored against documented 2025-2026 platform behavior (mobile truncation, engagement-bait suppression, carousel/Reels ranking signals, hashtag discovery). Distinct from social-media-analyzer (post-publish metrics analysis): reviews content and structure before or instead of publishing, with no engagement data required. 3 stdlib Python tools (caption_hook_analyzer, hashtag_auditor, post_review_scorer), 3 references citing 5+ sources each.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Alireza Rezvani"
+      },
+      "keywords": [
+        "instagram",
+        "social-media",
+        "caption-review",
+        "hashtag-audit",
+        "content-review",
+        "pre-publish",
+        "reels",
+        "carousel",
+        "marketing"
       ],
       "category": "marketing"
     },

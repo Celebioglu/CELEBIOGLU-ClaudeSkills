@@ -1,0 +1,13 @@
+{
+  "name": "instagram-post-review",
+  "description": "Pre-publish review of a single Instagram post — captions, hashtags, and format-fit — scored against documented 2025-2026 platform behavior (mobile truncation, engagement-bait suppression, carousel/Reels ranking signals, hashtag discovery). Distinct from social-media-analyzer (post-publish metrics analysis): this skill reviews content and structure before or instead of publishing, with no engagement data required. Ships 3 stdlib Python tools (caption_hook_analyzer.py, hashtag_auditor.py, post_review_scorer.py), 3 references citing 5+ authoritative sources each, and a review-report template.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alireza Rezvani",
+    "url": "https://alirezarezvani.com"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/skills/instagram-post-review",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": ["./"]
+}
