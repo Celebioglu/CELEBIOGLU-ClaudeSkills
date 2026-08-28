@@ -216,6 +216,46 @@ You do NOT need to do any of these steps in your PR.
 
 ---
 
+## Commit checklist hook
+
+Optional, and off by default. If you use [Claude Code](https://claude.com/claude-code), the repo
+ships a hook that reads this file and CONVENTIONS.md and reminds the agent to check its diff
+against the rules in both — the PR-target branch, SKILL.md frontmatter, the plugin.json schema,
+stdlib-only scripts, the "What NOT to Contribute" list — before it runs `git commit` or
+`git push`. It reminds; it does not block, and both source files are parsed fresh each time, so
+the checklist can never drift out of date with what this document actually says.
+
+See what it would tell the agent, without wiring anything up:
+
+```bash
+node .claude/hooks/contributing-check.mjs --preview
+```
+
+To turn it on, add this to your own `.claude/settings.local.json` — nothing is wired up for you:
+
+```json
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/contributing-check.mjs\""
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+The extraction logic has its own tests (`node --test .claude/hooks/contributing-check.test.mjs`),
+including a check that both CONTRIBUTING.md and CONVENTIONS.md still yield a non-empty rule set —
+so a future restructure of either file that the parser can't follow fails loudly instead of the
+hook going silently blank.
+
 ## Recognition
 
 Contributors are credited via:
